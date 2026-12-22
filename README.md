@@ -15,6 +15,8 @@
 
 **Query Workload Aware Relational Table Synthesis from Unstructured Text**
 
+Part of my work on [unstructured text analysis](https://www.aritramazumder.com/unstructured-text-analysis/).
+
 QuWARTS answers analytical SQL queries—filters, aggregations, and joins—over a corpus of unstructured documents. A *reference workload* guides an offline synthesis pass that discovers a schema, extracts tables, and normalizes entities. Online queries then run over the materialized tables, with incremental extraction only when a query mentions an attribute that was not in the reference workload.
 
 The system targets high answer quality without paying per-query extraction cost at runtime.
